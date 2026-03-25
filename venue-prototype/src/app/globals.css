@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-venue-coral: #EF9180;
+  --color-venue-orange: #F59E4D;
+  --color-venue-yellow: #FFC236;
+  --color-venue-teal: #84C9C9;
+  --color-venue-green: #72DA8E;
+  --color-venue-brown: #654D4E;
+  --color-venue-cream: #F6EEE6;
+  --color-venue-cream-dark: #E8DDD2;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+body {
+  font-family: var(--font-poppins);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
